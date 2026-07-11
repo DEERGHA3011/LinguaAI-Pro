@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LinguaAI Pro | AI Language Translator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+    <div class="bg-circle circle3"></div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <!-- Header -->
+
+            <div class="header">
+
+                <div>
+
+                    <h1>
+
+                        <i class="fa-solid fa-language"></i> LinguaAI Pro
+
+                    </h1>
+
+                    <p>
+
+                        AI Powered Smart Language Translator
+
+                    </p>
+
+                </div>
+
+                <button id="themeBtn">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Language Selection -->
+
+            <div class="language-box">
+
+                <div>
+
+                    <label>Translate From</label>
+
+                    <select id="source"></select>
+
+                </div>
+
+                <button id="swapBtn">
+
+                    <i class="fa-solid fa-right-left"></i>
+
+                </button>
+
+                <div>
+
+                    <label>Translate To</label>
+
+                    <select id="target"></select>
+
+                </div>
+
+            </div>
+
+            <!-- Text Area Section -->
+
+            <div class="text-section">
+
+                <div class="box">
+
+                    <h3>
+
+                        <i class="fa-solid fa-keyboard"></i> Input Text
+
+                    </h3>
+
+                    <textarea id="inputText" placeholder="Type your text here or use the microphone..."></textarea>
+
+                    <div class="counter">
+
+                        Characters :
+                        <span id="charCount">0</span>
+
+                    </div>
+
+                </div>
+
+                <div class="box">
+
+                    <h3>
+
+                        <i class="fa-solid fa-globe"></i> Translation
+
+                    </h3>
+
+                    <textarea id="outputText" readonly placeholder="Translated text will appear here..."></textarea>
+
+                </div>
+
+            </div>
+            <!-- Action Buttons -->
+
+            <div class="buttons">
+
+                <button id="voiceBtn">
+                    <i class="fa-solid fa-microphone"></i>
+                    Voice
+                </button>
+
+                <button id="translateBtn">
+                    <i class="fa-solid fa-language"></i>
+                    Translate
+                </button>
+
+                <button id="copyBtn">
+                    <i class="fa-solid fa-copy"></i>
+                    Copy
+                </button>
+
+                <button id="downloadBtn">
+                    <i class="fa-solid fa-download"></i>
+                    Download
+                </button>
+
+                <button id="clearBtn">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear
+                </button>
+
+            </div>
+
+            <!-- Translation History -->
+
+            <div class="history-box">
+
+                <h3>
+                    <i class="fa-solid fa-clock-rotate-left"></i> Translation History
+                </h3>
+
+                <ul id="historyList"></ul>
+
+            </div>
+
+            <!-- Toast Message -->
+
+            <div id="toast" class="toast"></div>
+
+            <!-- Footer -->
+
+            <footer>
+
+                <p>
+                    Made with ❤️ by <strong>Deergha</strong>
+                </p>
+
+            </footer>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
