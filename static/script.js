@@ -53,14 +53,23 @@ for (let code in languages) {
 
 source.value = "auto";
 target.value = "hi";
-new TomSelect("#source", {
-    create: false,
+/*new TomSelect("#source", {
+create: false,
     sortField: {
         field: "text",
         direction: "asc"
     },
     placeholder: "Search source language..."
 });
+
+new TomSelect("#target", {
+    create: false,
+    sortField: {
+        field: "text",
+        direction: "asc"
+    },
+    placeholder: "Search target language..."
+});*/
 
 
 
@@ -87,7 +96,7 @@ translateBtn.addEventListener("click", async() => {
             body: JSON.stringify({
                 text: inputText.value,
                 src: source.value,
-                dest: target.value
+                target: target.value
             })
 
         });
